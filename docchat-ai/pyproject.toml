@@ -1,0 +1,35 @@
+[project]
+name = "docchat-ai"
+version = "1.0.0"
+description = "DocChat AI — Document Q&A and Toxic Comment Detection with LoRA fine-tuned LLM"
+requires-python = ">=3.10"
+
+dependencies = [
+    "torch>=2.1.0",
+    "transformers>=4.40.0",
+    "peft>=0.10.0",
+    "datasets>=2.18.0",
+    "accelerate>=0.28.0",
+    "bitsandbytes>=0.43.0",
+    "fastapi>=0.110.0",
+    "uvicorn[standard]>=0.29.0",
+    "streamlit>=1.33.0",
+    "scikit-learn>=1.4.0",
+    "rouge-score>=0.1.2",
+    "bert-score>=0.3.13",
+    "pydantic>=2.6.0",
+    "python-multipart>=0.0.9",
+    "httpx>=0.27.0",
+    "tqdm>=4.66.0",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.0.0",
+    "black>=24.0.0",
+    "ruff>=0.4.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
